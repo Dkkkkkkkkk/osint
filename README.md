@@ -23,7 +23,7 @@ O **OSINT Scanner** é uma ferramenta de linha de comando (CLI) desenvolvida par
 | Módulo | Ação | Descrição Técnica |
 | :---: | :--- | :--- |
 | **RECON** | 🔍 Rastreamento | Mapeamento de usuários em plataformas como GitHub, Instagram, Reddit, entre outras, de forma assíncrona. |
-| **BREACH** | ☣️ Auditoria | Integração com o Hunter para verificação de credenciais e integridade de e-mails. |
+| **BREACH** | ☣️ Auditoria | Integração para verificação de credenciais e integridade de e-mails. |
 | **CRYPT** | 🗜️ Criptografia | Geração de hashes de segurança (MD5 e SHA256) diretamente no terminal. |
 | **DORKS** | 📡 Segurança | Geração de consultas (dorks) avançadas para encontrar arquivos e diretórios expostos. |
 
@@ -31,7 +31,7 @@ O **OSINT Scanner** é uma ferramenta de linha de comando (CLI) desenvolvida par
 
 ## ⚙️ Protocolos de Instalação
 
-Para que o script funcione corretamente, instale as bibliotecas necessárias para requisições e estilização do terminal:
+Para que o script funcione, instale as dependências executando:
 
 ```bash
-pip install aiohttp colorama
+pip install -r requirements.txt
